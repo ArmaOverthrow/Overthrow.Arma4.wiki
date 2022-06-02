@@ -20,9 +20,11 @@ Each member of the population who supports the RF pays a small donation to the c
 
 # Effects
 
+When support is < 25%:
+* Expensive to hire civ soldiers here
+
 When support is > 25%:
 * May reveal intel about OF in town area
-* Expensive to hire civ soldiers here
 
 When support is > 50%
 * May reveal intel about OF bases nearby
