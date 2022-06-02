@@ -17,7 +17,7 @@ _[Public]_
 
 # Effects
 
-Tax is paid to the owning faction according to stability. 0% = no tax. This is separate to “Support” donations above, which are paid regardless of the faction owning the town. Big shops in big towns will pay the most money, much more than donations, making the bigger towns much more important targets.
+Tax is paid to the owning faction according to stability. 0% = no tax. This is separate to [[Support]] donations, which are paid regardless of the faction owning the town. Big shops in big towns will pay the most money, much more than donations, making the bigger towns much more important targets.
 
 Tax calculation is: Number of local businesses x Population x Stability x Difficulty factor
 (A small village with no local businesses will pay no tax, only support donations)
