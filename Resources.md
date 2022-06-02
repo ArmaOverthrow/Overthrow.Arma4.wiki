@@ -1,5 +1,5 @@
 _aka money for the OF_  
-_[Private, revealable via intel]_
+`Private, revealable via intel`
 
 = how much the OF has to spend on new things or replacing the ones you blew up
 
