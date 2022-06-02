@@ -7,11 +7,11 @@ A base number is established as Number of RF bases + Number of RF-occupied towns
 
 # Modifiers
 
-\+ RF killing OF soldiers
-\+ RF recently took a village (including peacefully via support)
-\++ RF is known to have military hardware
-\++ RF recently took a town/city (not village)
-\+++ RF recently took a base
+\+ RF killing OF soldiers  
+\+ RF recently took a village (including peacefully via support)  
+\++ RF is known to have military hardware  
+\++ RF recently took a town/city (not village)  
+\+++ RF recently took a base  
 
 \- Over time (passive)
 
