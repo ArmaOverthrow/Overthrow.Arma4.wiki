@@ -28,12 +28,12 @@ When support is > 25%:
 
 When support is > 50%
 * May reveal intel about OF bases nearby
-* Local government and business may donate money (on top of tax, see below)
+* Local government and business may donate money (on top of tax, see [[Stability]])
 
 When support is > 75%
 * OF patrols in town will cause -Stability
 * Will reveal all OF intel in town and surrounds
 * Cheap to hire civ soldiers here
-* All government and local business will donate money (on top of tax, see below)
+* All government and local business will donate money (on top of tax, see [[Stability]])
 * Possibility for town to auto-flip to RF (if population is low)
 
