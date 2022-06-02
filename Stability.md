@@ -1,5 +1,5 @@
 _aka Happiness_  
-_[Public]_
+`Public`
 
 = percentage of happiness with the currently owned faction (the OF, or RF)
 
