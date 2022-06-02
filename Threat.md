@@ -1,5 +1,5 @@
 _aka how well you’re doing_  
-_[Private, revealable via intel]_
+`Private, revealable via intel`
 
 = how much of a threat the OF considers the RF %
 
