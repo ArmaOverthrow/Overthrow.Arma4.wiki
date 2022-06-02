@@ -1,6 +1,10 @@
 **OF = Occupying faction (the enemy, USSR by default)**
+
 **RF = Resistance faction (you)**
+
 **SF = Supporting faction (an opposing world power, USA by default)**
+
+***
 
 The factions are not set in stone. An overthrow mission defines the factions available, their group compositions, loadouts, etc. On game start you will be able to choose which factions are occupying, resistance and supporting.
 
