@@ -1,5 +1,5 @@
 _aka Hearts and Minds_  
-_[Public]_
+`Public`
 
 = population supporting / total population % (easier to shift in small towns/villages)
 
