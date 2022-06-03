@@ -3,7 +3,7 @@ Every city, town and village on the map is another objective. At game start they
 # Support
 _Main Article: [[Support]]_
 
-Each city, town and vilage has its own [[support]] level. This indicates how many of the population there currently support the resistance in their efforts to liberate the island. Each member of the population who supports the RF will pay a small amount in donation regularly. High levels of support may provide intel or amateur civilian AI soldiers for cheap.
+Each city, town and village has its own [[support]] level. This indicates how many of the population there currently support the resistance in their efforts to liberate the island. Each member of the population who supports the RF will pay a small amount in donation regularly. High levels of support may provide intel or amateur civilian AI soldiers for cheap.
 
 # Stability
 _Main Article: [[Stability]]_
