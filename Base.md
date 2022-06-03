@@ -17,6 +17,6 @@ When you own a base it gives you certain advantages:
   * Helipads: They don't do anything really but they look cool
   * Various strong defensive structures (walls etc)
 
-* End game
+# End game
 
 When the QRF for the final remaining base is started, an end game scenario will be triggered. A full OF invasion force will come from off the map and attempt to retake as many bases as possible at once. If this force is repelled you will "win" Overthrow, but the game will not end if you want to keep playing barbie dolls on your newly liberated island paradise.
