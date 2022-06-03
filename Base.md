@@ -7,7 +7,7 @@ You capture a base by lowering the OF flag and raising your own, which takes a s
 When you own a base it gives you certain advantages:
 
 * Access to purchase SF (Supporting Faction) and RF vehicles
-* Ability for any RF player to set the Base as [[Home]] (respawn point)
+* Ability for any RF player to set the Base as [[Your Home]] (respawn point)
 * Ability to upgrade the base with useful buildings like..
   * Barracks: Hire trained AI soldier groups you can command
   * Radar: Detect enemy air assets
