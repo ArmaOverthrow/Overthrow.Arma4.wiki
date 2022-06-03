@@ -8,7 +8,7 @@ Each city, town and village has its own [[support]] level. This indicates how ma
 # Stability
 _Main Article: [[Stability]]_
 
-Each city, town and vilage has its own [[stability]] level. This indicates the level of anarchy in this town, affecting the prices of store items and the amount of crime there.
+Each city, town and village has its own [[stability]] level. This indicates the level of anarchy in this town, affecting the prices of store items and the amount of crime there.
 
 # Capturing a city or town
 
