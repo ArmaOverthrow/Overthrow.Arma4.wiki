@@ -12,7 +12,6 @@ See topics on the right ->
 1. Otherwise, if possible please post it to the "Issues" tab above and attach your logs so we can prioritize and keep track of it. Please mention if the bug occured in single-player or multiplayer
 
 # Currently known issues
-* Cannot save game on XBOX (engine limitation currently, cannot be fixed, bother Bohemia about it)
 * Player loadouts are not saved/loaded
 * Weather is not saved/loaded
 * Posters often clip through walls
