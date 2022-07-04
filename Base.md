@@ -2,7 +2,7 @@ Miltary Bases are located around the map (in Everon there are 6). At the start o
 
 # Capturing a base
 
-You capture a base by lowering the OF flag and raising your own, which takes a set time according to [[difficulty level]]. If you die this timer is reset. You must then win a [[QRF]] event and defend it from the reserve forces coming from all other bases.
+You capture a base by approaching the flag there and holding the action button for 15 seconds on it. You must then win a [[QRF]] event and defend it from the reserve forces coming from all other bases.
 
 When you own a base it gives you certain advantages:
 
