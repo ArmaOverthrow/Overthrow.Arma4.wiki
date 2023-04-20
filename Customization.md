@@ -1,0 +1,99 @@
+The process for creating your own custom Overthrow missions, porting Overthrow to other maps, or just tweaking your own experience is relatively much simpler than in Overthrow 1.0. You are also free to post your own versions, modifications, compatability patches etc to the Arma Reforger Workshop.
+
+First of all just install "Arma Reforger Tools" from the tools section of your Steam client. You must own the Steam (PC) version of Arma Reforger, it is not possible to create content on Xbox. Make sure the Overthrow mod is also installed into your game and is up to date before continuing.
+
+### Create a new Workbench Project
+
+1. When you open Arma Reforger Tools, in the Enfusion Workbench Launcher click on "Create New"
+1. Give the Project a name, location and choose "Overthrow" as a dependancy
+
+![Creating a new project](https://i.imgur.com/plLRJTR.png)
+
+### Adapting an existing project
+
+If you already have a workbench project, you just need to add Overthrow as a dependancy
+
+1. Open Workbench > Settings
+1. Add `58D0FB3206B6F859` as a dependancy, this is the ID of the Overthrow mod in Reforger
+
+![Adding Overthrow as a dependancy](https://i.imgur.com/Z1K53G1.png)
+
+### Basic Setup
+
+Create your own "world" that inherits an existing official Overthrow world (For porting to other maps see below)
+
+1. In the Workbench, navigate to `Overthrow/Worlds/MP/OVT_Campaign_<Map>.ent` and double click it (The default Reforger map is "Eden")
+1. In the world editor that opens, click on File > New World
+1. Choose "Sub-scene (of current world)"
+1. Go File > Save World As
+1. Put the new world into a folder within your project, you should see a folder (ie "MyOverthrow" or whatever you called your project)
+
+And you are ready to start creating your own special snowflake version of Overthrow.
+
+### Minor Customization
+
+If you just want to customize your experience a little, including:
+
+- Changing prices
+- Changing loadouts
+- Changing what shops or the gun dealers sell
+- Making a third-party weapon mod work
+- Adding vehicles from third-party mods
+- Tweaking hidden variables
+- etc.
+
+Then it's super easy!
+
+1. In the search field top left, type Overthrow
+1. Under "managers" you will see an OVT_OverthrowGameMode, click on it
+1. On the right hand side you will see a multitude of Components that configure Overthrow
+
+We will go into more detail about how all of these work on the wiki at a later date, but if you have a look around those components you will find everything from prices to loadouts and hundreds of hidden variables. Simply change what you want and if you followed the steps above they will only apply to your mod.
+
+### Creating your own mission
+
+To make your world an option from inside the actual game so you can play it outside of the Workbench you need to create a mission config:
+
+1. Click on your mod folder, or create a "Missions" folder if you want to
+1. In the workbench, bottom left, click Create > Config File
+1. Use the name `24_OVT_<Map Name>_<Your mod name>`
+1. Choose "SCR_MissionHeader" as the base
+1. At the top, select your world
+1. Enter the other details ie name, add images if you want (see Reforger docs)
+
+You should be able to now see your mission as an option when you open your game and make sure your workbench mod is loaded.
+
+### Advanced: Creating a new mission from scratch
+#### Third-Party maps
+If you are a map creator who wants to make Overthrow work with your map, we recommend that you do NOT add Overthrow as a dependancy of your map project. Your map should be released with minimal dependancies and you instead create a separate mod called `Overthrow: Your Map Name` which sets both your map and Overthrow as dependancies. Release both separately and link to the Overthrow mission in your map's description if you like.
+
+If you just want to make Overthrow work on your favourite third party map, that's also possible.
+
+#### Set-up
+
+1. Load the map world you want to add Overthrow to
+1. Click on File > New World
+1. Choose "Sub-scene (of current world)"
+1. Go File > Save World As
+1. Use the name `OVT_Campaign_<Map Name>`
+1. Click on the "Resource Browser" tab at bottom of world editor
+1. Navigate to `/Overthrow/Prefabs/GameMode`
+1. Drag in the `OVT_OverthrowGameMode` and `OVT_FactionManager` prefabs
+1. Search the Resource Browser and add the following prefabs from the base Reforger install if they don't already exist on your map:
+  - PerceptionManager
+  - PreloadManager
+  - RadioManager
+  - SCR_CameraManager
+  - SCR_AIWorld
+  - ScriptedChatEntity
+  - LoadoutManager_Base
+
+#### Configuration
+
+> Note: this section of the guide will change often. Make sure to check back as configuration and required map prefabs are likely to change a lot during development.
+
+1. Click on the SCR_CameraManager and set the options down the bottom "Default view position" and "Default view angles" to choose a beautiful camera position to show before the game starts
+1. Click on the LoadoutManager_Base and choose a default player loadout (only the FIA faction is needed, other factions may or may not work) or choose the loadout provided with Overthrow
+1. Change any other settings you want to on OVT_OverthrowGameMode and change the available factions if you need in OVT_FactionManager
+
+The Overthrow mod does it's best to detect as much as possible, from houses to enemy bases etc. It does this by looking at map markers and model names. To help Overthrow find the correct landmarks on your map, make sure to use GenericEntitys with SCR_MapDescriptorComponents attached the same way they are used in the vanilla Arma Reforger maps supplied by Bohemia. Overthrow will use these to find towns, bases, radio towers etc. The occupying faction will also comply to building slots for checkpoints and base upgrades so make sure to place them on your map as well.
