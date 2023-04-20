@@ -63,7 +63,7 @@ To make your world an option from inside the actual game so you can play it outs
 
 You should be able to now see your mission as an option when you open your game and make sure your workbench mod is loaded.
 
-### Advanced: Creating a new mission from scratch
+### Advanced: Creating a new world from scratch
 #### Third-Party maps
 If you are a map creator who wants to make Overthrow work with your map, we recommend that you do NOT add Overthrow as a dependancy of your map project. Your map should be released with minimal dependancies and you instead create a separate mod called `Overthrow: Your Map Name` which sets both your map and Overthrow as dependancies. Release both separately and link to the Overthrow mission in your map's description if you like.
 
