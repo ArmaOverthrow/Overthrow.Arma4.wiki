@@ -31,7 +31,7 @@ Cons:
 - Takes a long time for support to increase
 
 ## Deliver Medical Supplies
-You don't need a "job" to deliver medical supplies to a town. At any time you can buy medical supplies (gauze, bandages etc) and deliver them to the center of a town/city. You will raise [[Support]] there which will lead to donations.
+You don't need a "job" to deliver medical supplies to a town. At any time you can buy medical supplies (gauze, bandages etc) and deliver them to the center of a town/city. You will raise [[Support]] there which will lead to donations. Just put the items in your vehicle and use the "Deliver Medical Supplies" action on your boot.
 
 Pros:
 - Raise support and work towards taking towns
