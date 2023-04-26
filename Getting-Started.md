@@ -24,10 +24,21 @@ Cons:
 Putting up posters advertising the resistance will gain [[Support]] in a town that will garner donations from the populace. Go into a town and using the Overthrow "U" menu select "Place" and select posters. Put them on walls around the town and then wait for the support to go up. You can check the current support by using the "Map Info" item from the Overthrow menu and clicking on the town. It takes time for the posters to take effect
 
 Pros:
+- Raise support and work towards taking towns
 - Can generate passive income for the whole resistance (from donations)
 
 Cons:
 - Takes a long time for support to increase
+
+## Deliver Medical Supplies
+You don't need a "job" to deliver medical supplies to a town. At any time you can buy medical supplies (gauze, bandages etc) and deliver them to the center of a town/city. You will raise [[Support]] there which will lead to donations.
+
+Pros:
+- Raise support and work towards taking towns
+- Can generate passive income for the whole resistance (from donations)
+
+Cons:
+- Takes a long time for support to go up
 
 ## Drug Dealing
 Larger towns and cities have a "gun dealer" with a gun icon on the map, gun dealers also sell drugs and they can be sold to the civilians walking around for a small profit. If you buy the drugs in towns closer to ports they will be cheaper and can be sold for a higher profit in towns further from ports.
