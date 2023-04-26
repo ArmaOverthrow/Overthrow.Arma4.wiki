@@ -60,7 +60,7 @@ Cons:
 - Takes time to drive the distances required
 
 ## Stealing
-The Occupying faction stores all sorts of expensive items at their bases in caches. Infiltrate them and try to get away with the goods, or try to find the patrols they send into towns and kill/steal from them.
+The Occupying faction stores all sorts of expensive items at their bases in caches. Infiltrate them and try to get away with the goods, or try to find the patrols they send into towns and kill/steal from them. Sell the (legal) items you steal at the various shops in towns.
 
 Pros:
 - 100% profit
