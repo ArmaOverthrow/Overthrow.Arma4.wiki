@@ -3,3 +3,4 @@
 ## [[Support]]
 ## [[Stability]]
 ## [[Customization]]
+## [[Dedicated Server Setup]]
