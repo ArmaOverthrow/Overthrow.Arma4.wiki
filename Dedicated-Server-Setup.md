@@ -45,7 +45,7 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
 ## Important notes
 
 ### gameHostRegisterBindAddress
-This must be set in order for your server to connect to the bohemia.net backend and provide Overthrow with a unique persistent player ID.
+This MUST be set to your external IP address in order for your server to connect to the bohemia.net backend and provide Overthrow with a unique persistent player ID.
 
 ### scenarioId
 Make sure to use the exact scenario id shown.
