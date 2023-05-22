@@ -42,6 +42,11 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
     }
 }
 ```
+## Save/Load
+Autosave will happen every 10 mins, or you can use the "Save" option from Overthrow menu if you are an officer.
+
+To load the save on your dedicated server when it starts, you will need to copy the save from the ".save/sessions" folder into the ".save" folder and add `-loadSaveFile OVT_Campaign_Eden` to the commandline parameters
+
 ## Important notes
 
 ### gameHostRegisterBindAddress
