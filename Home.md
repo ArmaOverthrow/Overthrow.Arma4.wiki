@@ -1,6 +1,13 @@
 Welcome to the Overthrow 2.0 wiki
 
-See topics on the right ->
+## Main Topics
+
+#### [[Getting Started]]
+#### [[Factions]]
+#### [[Support]]
+#### [[Stability]]
+#### [[Customization]]
+#### [[Dedicated Server Setup]]
 
 # Before asking for help
 1. Please disable ALL other mods besides Overthrow and try again
@@ -12,24 +19,22 @@ See topics on the right ->
 1. Otherwise, if possible please post it to the "Issues" tab above and attach your logs so we can prioritize and keep track of it. Please mention if the bug occured in single-player or multiplayer
 
 # Currently known issues
-* Player loadouts are not saved/loaded
-* Weather is not saved/loaded
-* Posters often clip through walls
+See https://github.com/ArmaOverthrow/Overthrow.Arma4/issues
 
 # How to contribute
 
-## Poster designs and/or ideas
+## Join the conversation on Discord
 
-We need a bunch of recruitment posters in game so there's lots of variation. Submit your ideas in the reforger channel or submit your own photoshopped masterpieces at multiples of 1024 px (so 1024x1024, 1024x2048 etc). Please keep your designs politically agnostic, that is to say not aimed at or in favor of any specific "side" or faction in particular.
+https://discord.gg/j6CvmFfZ95
 
 ## Localization
 
-There's going to be a lot of text in Overthrow so if you'd like to see it in your own language and think you can put together a decent enough translation just hit me up and I'll add you to a new private channel where we can coordinate this moving forward.
+There's going to be a lot of text in Overthrow so if you'd like to see it in your own language and think you can put together a decent enough translation just mention it on discord and you'll add you to a private channel where we coordinate localization efforts.
 
 ## Testing and submitting bugs
 
-Just play it and try to break it, of course. If there is something "game-breaking" (ie it stops you from being able to play) then go ahead and tell me in #overthrow-reforger. Otherwise for smaller bugs please post them to https://github.com/ArmaOverthrow/Overthrow.Arma4/issues if you can, a GitHub account is free and it really helps me to keep track of them
+Just play it and try to break it, of course. If there is something "game-breaking" (ie it stops you from being able to play) then go ahead and tell us in #overthrow-reforger. Otherwise for smaller bugs please post them to https://github.com/ArmaOverthrow/Overthrow.Arma4/issues if you can, a GitHub account is free and it really helps us to keep track of them.
 
 ## Ideas
 
-You can post ideas to GitHub as well if you want to, or just mention them in either #suggestions or the reforger channel. Any and all ideas are welcome but will of course be subject to approval
+You can post ideas to GitHub as well if you want to, or just mention them in #reforger-suggestions on Discord. Any and all ideas are welcome but will of course be subject to approval
