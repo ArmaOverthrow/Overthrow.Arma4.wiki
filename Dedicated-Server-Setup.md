@@ -42,6 +42,10 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
     }
 }
 ```
+## Start Game Options
+
+Currently (as of v1.1.0) you cannot change any settings for the game (ie Occupying Faction) on a dedicated server, it will default to USSR. We will add options to the server settings config.json to control these very soon, including loads of difficuly settings to tailor your server experience.
+
 ## Save/Load
 Autosave will happen every 10 mins, or you can use the "Save" option from Overthrow menu if you are an officer. Saves are made to the `.db` folder in your profile folder. A save will also trigger whenever the server is stopped or restarted to avoid server crashes wiping progress, so keep this in mind. Ideally back this folder up only when the server is completely stopped. And it must be restored from backup only when server is completely stopped as well.
 
