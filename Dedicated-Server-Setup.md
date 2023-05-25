@@ -43,9 +43,9 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
 }
 ```
 ## Save/Load
-Autosave will happen every 10 mins, or you can use the "Save" option from Overthrow menu if you are an officer.
+Autosave will happen every 10 mins, or you can use the "Save" option from Overthrow menu if you are an officer. Saves are made to the `.db` folder in your profile folder. A save will also trigger whenever the server is stopped or restarted to avoid server crashes wiping progress, so keep this in mind. Ideally back this folder up only when the server is completely stopped. And it must be restored from backup only when server is completely stopped as well.
 
-To load the save on your dedicated server when it starts, you will need to add `-loadSaveFile OVT_Campaign_Eden` to the commandline parameters
+Saves will automatically load if there is a .db folder present when the server starts up, you DO NOT need to use the `-loadSaveFile` commandline option, that is for the built-in Reforger save system and it will just have no effect. If you want to start a new game, simply rename or delete the `.db` folder while the server is completely stopped.
 
 ## Important notes
 
