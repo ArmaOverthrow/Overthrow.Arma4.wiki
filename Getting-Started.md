@@ -34,7 +34,7 @@ The smallest villages on the map can be captured without a fight. The occupying 
 - Deliver medical supplies to the center of the village by using your UAZ469 and selecting the action on your trunk
 - Capturing any bases close to the town
 
-The easiest villages to capture depend if they have a radio tower nearby. Ones without can be captured without firing a single shot but it will take time.
+> Tip: The easiest villages to capture depend if they have a radio tower nearby. Ones without can be captured without firing a single shot but it will take time.
 
 ### Effects
 
@@ -43,7 +43,7 @@ Captured villages, towns, and cities provide a decent amount of regular income. 
 ## Posters
 Putting up posters advertising the resistance will gain [[Support]] in a town that will garner donations from the populace. Go into a town and using the Overthrow "U" menu select "Place" and select posters. Put them on walls around the town and then wait for the support to go up. You can check the current support by using the "Map Info" item from the Overthrow menu and clicking on the town. It takes time for the posters to take effect.
 
-Placing more than 5 posters in a town will have no effect, it caps out at +25% (5% per poster). 
+> Placing more than 5 posters in a town will have no effect, it caps out at +25% (5% per poster). 
 
 Pros:
 - Raise support and work towards taking towns
