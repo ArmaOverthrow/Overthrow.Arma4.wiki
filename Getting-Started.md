@@ -54,7 +54,9 @@ Captured villages, towns, and cities provide a decent amount of regular income. 
 ## Posters
 Putting up posters advertising the resistance will gain [[Support]] in a town that will garner donations from the populace. Go into a town and using the Overthrow "U" menu select "Place" and select posters. Put them on walls around the town and then wait for the support to go up. You can check the current support by using the "Map Info" item from the Overthrow menu and clicking on the town. It takes time for the posters to take effect.
 
-> Placing more than 5 posters in a town will have no effect, it caps out at +25% (5% per poster). 
+Placing more than 5 posters in a town will have no effect, it caps out at +25% (5% per poster). 
+
+> Tip: You can catch buses between villages to cover more of them faster and gain support, even with your starting $100
 
 Pros:
 - Raise support and work towards taking towns
