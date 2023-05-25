@@ -8,7 +8,18 @@ You start Overthrow with only the following assets:
 - A map
 - A flashlight
 
-In order to progress the revolution you are going to need a few things, but you mostly just need money. You can get cash by doing any of the following:
+In order to progress the revolution you are going to need a few things, but mostly money. Below is a basic run down of what Overthrow has for you to navigate the island and make some cash.
+
+## Getting around
+
+### Your car
+You spawn with a car in your garage. That car will also be shown on your map if you forget where you parked.
+
+### Bus
+Walk up to any bus stop, most towns have at least one. Use the "Catch Bus" action on the bus stop to fast travel to any other bus stop (a red "P" icon on the map) for a fee.
+
+### Buying vehicles
+You can purchase selected vehicles (without weapons) at the various vehicle dealerships on the map, look for a car icon.
 
 ## Jobs
 Jobs are the best way to discover the gameplay elements of Overthrow while earning cash. Just open the Overthrow menu (PC: U key) and click on "Jobs" to see what is available.
