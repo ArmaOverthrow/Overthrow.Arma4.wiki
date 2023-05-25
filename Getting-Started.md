@@ -6,6 +6,7 @@ You start Overthrow with only the following assets:
 - A house
 - A car (in your garage)
 - A map
+- A flashlight
 
 In order to progress the revolution you are going to need a few things, but you mostly just need money. You can get cash by doing any of the following:
 
