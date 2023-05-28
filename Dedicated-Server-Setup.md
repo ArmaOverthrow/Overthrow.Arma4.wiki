@@ -31,24 +31,24 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
         },
         "mods": [
         	{
-				"modId": "59B657D731E2A11D",
-				"name": "Overthrow"
-			},
-			{
-				"modId": "59B70A5A19E9B51E",
-				"name": "Vergys Custom Clothing"
-			},
+			"modId": "59B657D731E2A11D",
+			"name": "Overthrow"
+		},
+		{
+			"modId": "59B70A5A19E9B51E",
+			"name": "Vergys Custom Clothing"
+		},
           	{
-				"modId": "59689E02BA18B635",
-				"name": "Unflip Me"
+			"modId": "59689E02BA18B635",
+			"name": "Unflip Me"
           	},
           	{
-				"modId": "5D6EBC81EB1842EF",
-				"name": "Enfusion Persistence Framework"
+			"modId": "5D6EBC81EB1842EF",
+			"name": "Enfusion Persistence Framework"
           	},
           	{
-				"modId": "5D6EA74A94173EDF",
-				"name": "Enfusion Database Framework"
+			"modId": "5D6EA74A94173EDF",
+			"name": "Enfusion Database Framework"
           	},
         ]
     }
