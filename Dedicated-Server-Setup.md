@@ -64,6 +64,9 @@ Saves will automatically load if there is a .db folder present when the server s
 ### publicAddress
 This MUST be set to your external IP address in order for your server to connect to the bohemia.net backend and provide Overthrow with a unique persistent player ID.
 
+### passwordAdmin
+You need to set an admin password so the server admin can login (type `#login password` into the chat) and become an officer for the resistance
+
 ### scenarioId
 Make sure to use the exact scenario id shown.
 
