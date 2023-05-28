@@ -61,7 +61,7 @@ Saves will automatically load if there is a .db folder present when the server s
 
 ## Important notes
 
-### gameHostRegisterBindAddress
+### publicAddress
 This MUST be set to your external IP address in order for your server to connect to the bohemia.net backend and provide Overthrow with a unique persistent player ID.
 
 ### scenarioId
