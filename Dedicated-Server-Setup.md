@@ -7,20 +7,20 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
 ```
 {
     "dedicatedServerId": "",
-    "region": "US",
-    "passwordAdmin": "changeme",
-    "gameHostBindAddress": "<Your IP>",
-    "gameHostBindPort": 2001,
-    "gameHostRegisterBindAddress": "<Your IP>",
-    "gameHostRegisterPort": 2001,
+    "region": "US",  	
+    "bindAddress": "<Your IP>",
+    "bindPort": 2001,
+    "publicAddress": "<Your IP>",
+    "publicPort": 2001,
     "game": {
-        "name": "Overthrow",
+        "name": "Overthrow Test Server | opengroup.id",
         "scenarioId": "{3DAD390C31623F04}Missions/24_OVT_Eden.conf",
-        "playerCountLimit": 64,
+	"maxPlayers": 32,
         "autoJoinable": true,
-        "password": "",
+        "password": "changeme",
+	"passwordAdmin": "changeme",
         "visible": true,
-        "supportedGameClientTypes": [
+        "supportedPlatforms": [
             "PLATFORM_PC",
             "PLATFORM_XBL"
         ],
@@ -31,13 +31,25 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
         },
         "mods": [
         	{
-			"modId": "59B657D731E2A11D",
-			"name": "Overthrow"
-		},
-		{
-			"modId": "59B70A5A19E9B51E",
-			"name": "Vergys Custom Clothing"
-		}
+				"modId": "59B657D731E2A11D",
+				"name": "Overthrow"
+			},
+			{
+				"modId": "59B70A5A19E9B51E",
+				"name": "Vergys Custom Clothing"
+			},
+          	{
+				"modId": "59689E02BA18B635",
+				"name": "Unflip Me"
+          	},
+          	{
+				"modId": "5D6EBC81EB1842EF",
+				"name": "Enfusion Persistence Framework"
+          	},
+          	{
+				"modId": "5D6EA74A94173EDF",
+				"name": "Enfusion Database Framework"
+          	},
         ]
     }
 }
