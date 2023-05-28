@@ -45,7 +45,7 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
           	{
 			"modId": "5D6EA74A94173EDF",
 			"name": "Enfusion Database Framework"
-          	},
+          	}
         ]
     }
 }
