@@ -39,10 +39,6 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
 			"name": "Vergys Custom Clothing"
 		},
           	{
-			"modId": "59689E02BA18B635",
-			"name": "Unflip Me"
-          	},
-          	{
 			"modId": "5D6EBC81EB1842EF",
 			"name": "Enfusion Persistence Framework"
           	},
