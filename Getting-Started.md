@@ -10,7 +10,13 @@ You start Overthrow with only the following assets:
 
 In order to progress the revolution you are going to need a few things, but mostly money. Below is a basic run down of what Overthrow has for you to navigate the island and make some cash.
 
+### The Overthrow Menu
+You open the Overthrow main menu by hitting `U` on PC or by holding down on the D-Pad on a controller. There you will see most of the main features of Overthrow.
+
 ## Getting around
+
+### Fast Travel
+You can fast travel to any house you own (including the one you start in), to your [[camp]] (that you can place), to any FOB placed by any player, or any captured base. Just choose it from the overthrow menu and then click anywhere near one of those items on the map. You will fast travel to the place you click on as long as it's close enough.
 
 ### Your car
 You spawn with a car in your garage. That car will also be shown on your map if you forget where you parked.
