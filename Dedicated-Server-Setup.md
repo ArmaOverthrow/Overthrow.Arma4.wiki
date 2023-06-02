@@ -50,6 +50,9 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
     }
 }
 ```
+
+You can validate your config.json here: https://uro1.gitlab.io/ar-server-config-checker/
+
 ## Start Game Options
 
 Currently (as of v1.1.0) you cannot change any settings for the game (ie Occupying Faction) on a dedicated server, it will default to USSR. We will add options to the server settings config.json to control these very soon, including loads of difficulty settings to tailor your server experience.
@@ -60,6 +63,9 @@ Autosave will happen every 10 mins, or you can use the "Save" option from Overth
 Saves will automatically load if there is a .db folder present when the server starts up, you DO NOT need to use the `-loadSaveFile` commandline option, that is for the built-in Reforger save system and it will just have no effect. If you want to start a new game, simply rename or delete the `.db` folder while the server is completely stopped.
 
 ## Important notes
+
+### mods
+If you want your server to always download the latest version of the mods, do not include a version number in the "mods" section of your config.json, just leave it out (as above)
 
 ### publicAddress
 This MUST be set to your external IP address in order for your server to connect to the bohemia.net backend and provide Overthrow with a unique persistent player ID.
