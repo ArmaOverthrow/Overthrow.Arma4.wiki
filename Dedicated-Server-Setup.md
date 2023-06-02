@@ -65,6 +65,8 @@ Saves will automatically load if there is a .db folder present when the server s
 ## Important notes
 
 ### mods
+Overthrow and it's dependancies must be listed in the mods section. You are free to add more if you wish, but before reporting bugs please first try it with only Overthrow and it's dependancies.
+
 If you want your server to always download the latest version of the mods, do not include a version number in the "mods" section of your config.json, just leave it out (as above)
 
 ### publicAddress
@@ -78,6 +80,3 @@ Make sure to use the exact scenario id shown.
 
 ### BattleEye
 You can turn this off if you want as Overthrow is PvE only.
-
-### mods
-Overthrow and it's dependancies must be listed in the mods section. You are free to add more if you wish, but before reporting bugs please first try it with only Overthrow and it's dependancies.
