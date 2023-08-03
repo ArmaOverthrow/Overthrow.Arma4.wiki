@@ -1,10 +1,3 @@
-A warehouse can be built at:
+Warehouses can be bought using the [[Real Estate]] menu. They can be found all over the map.
 
-* A Captured [[Base]]
-* Captured [[Cities, towns and villages]]
-
-It provides a map-wide infinite and safe storage of gear. You can access a warehouse on foot or with a vehicle and transfer items to/from the warehouse. Items placed in a warehouse can instantly be accessed at any other warehouse on the map. Items can be exported from the warehouse at [[Ports]] or items can be imported into it there also.
-
-Warehouses will also provide the ability to load/save/apply loadouts to yourself or your AI soldiers, assuming the items required are available there.
-
-The OF will consider your warehouses high-value targets and attempt to destroy them. If all your warehouses are destroyed the items within them will also be destroyed.
+It provides an infinite and safe storage of gear. You can access a warehouse with a vehicle and transfer items to/from the warehouse by using the [[Vehicle Menu]] (Shift+U while driving a vehicle on PC, Left Trigger + up d-pad on xbox)
