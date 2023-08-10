@@ -4,7 +4,7 @@ You can setup a "Discord Web Hook" to notify a channel on your discord server wh
 - A base/village/town/city has changed hands
 - A radio tower has changed hands
 
-You do not need to have a dedicated server for this feature, it will work in single player or hosted multiplayer as well.
+You do not need to have a dedicated server for this feature, it will work in single player or hosted multiplayer as well, but not on X-box single player.
 
 ## How to setup
 You must have the "Create web hook" permission for the channel you want to notify, or be admin of the Discord server. Then simply click the "edit channel" button.
