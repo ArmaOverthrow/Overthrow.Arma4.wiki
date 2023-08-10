@@ -61,7 +61,9 @@ After starting the server at least once, a config file "Overthrow_Config.json" w
 See [[Discord Web Hook]]
 
 ### occupyingFaction
-Choose which faction will be the occupying faction. The faction must be configured properly in a "compatibility mod" (ie the RHS Compatibility mod). The occupying faction cannot be "FIA"
+Choose which faction will be the occupying faction. The faction must be configured properly in a "compatibility mod" (ie the RHS Compatibility mod). The occupying faction cannot be "FIA".
+
+If this is left blank, the default will be used.
 
 Possible values:
 - USSR (Default)
