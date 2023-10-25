@@ -8,6 +8,7 @@ Welcome to the Overthrow 2.0 wiki
 #### [[Stability]]
 #### [[Customization]]
 #### [[Dedicated Server Setup]]
+#### [[Frequently Asked Questions]]
 
 # Before asking for help
 1. Read the [[Frequently Asked Questions]]
