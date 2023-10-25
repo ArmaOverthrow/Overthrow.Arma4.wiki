@@ -10,6 +10,7 @@ Welcome to the Overthrow 2.0 wiki
 #### [[Dedicated Server Setup]]
 
 # Before asking for help
+1. Read the [[Frequently Asked Questions]]
 1. Please disable ALL other mods besides Overthrow and try again
 1. Check the "Issues" tab above to see if its already been reported
 1. Check the "Known issues" below to see if we already know about it
