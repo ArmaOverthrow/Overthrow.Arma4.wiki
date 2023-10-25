@@ -4,3 +4,4 @@
 ## [[Stability]]
 ## [[Customization]]
 ## [[Dedicated Server Setup]]
+## [[Frequently Asked Questions]]
