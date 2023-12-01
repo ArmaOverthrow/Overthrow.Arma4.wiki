@@ -4,7 +4,7 @@ https://community.bistudio.com/wiki/Arma_Reforger:Server_Hosting
 
 ## Example config.json
 
-```
+```json
 {
     "dedicatedServerId": "",
     "region": "US",  	
