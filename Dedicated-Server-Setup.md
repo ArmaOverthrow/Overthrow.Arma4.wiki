@@ -58,7 +58,13 @@ You can validate your config.json here: https://uro1.gitlab.io/ar-server-config-
 After starting the server at least once, a config file "Overthrow_Config.json" will be created in your profile folder. In here you can set some options:
 
 ### officers
-A list of player UIDs that will be automatically assigned as officers
+A list of player UIDs that will be automatically assigned as officers. You can access player UIDs by looking at your console.log when a player joins, you will see a line such as:
+
+```
+16:26:20.269 SCRIPT       : Setting up player: sdjfh389-058b-4723-b035-e4ce44079f87
+```
+
+You will need to copy the `sdjfh389-058b-4723-b035-e4ce44079f87` part and put that inside the officers list in your config file. See an example below.
 
 ### discordWebHookURL
 See [[Discord Web Hook]]
@@ -80,7 +86,8 @@ Possible values:
     "occupyingFaction": "RHS_RF_MSV",
     "discordWebHookURL": "https://discord.com/api/webhooks/212341235234535/9hVDHFWRKN9m7xY21hDljObgyppH9tqdLg5sBK2CpzvfKGvq7jpTGOeaPD3GcVzIBvJ6",
     "officers": [
-        "00000000-7bfb-4fe6-b005-b53576550c8f"
+        "00000000-7bfb-4fe6-b005-b53576550c8f",
+        "00000000-5afb-4fd3-b001-b53786550c9a"
     ]
 }
 ```
