@@ -57,6 +57,9 @@ You can validate your config.json here: https://uro1.gitlab.io/ar-server-config-
 
 After starting the server at least once, a config file "Overthrow_Config.json" will be created in your profile folder. In here you can set some options:
 
+### officers
+A list of player UIDs that will be automatically assigned as officers
+
 ### discordWebHookURL
 See [[Discord Web Hook]]
 
@@ -70,6 +73,17 @@ Possible values:
 - US
 - RHS_RF_MSV (Default if RHS Compatibility mod is loaded)
 - RHS_US_USMC (Only available with RHS Compatibility mod)
+
+### Example Overthrow_Config.json
+```json
+{
+    "occupyingFaction": "RHS_RF_MSV",
+    "discordWebHookURL": "https://discord.com/api/webhooks/212341235234535/9hVDHFWRKN9m7xY21hDljObgyppH9tqdLg5sBK2CpzvfKGvq7jpTGOeaPD3GcVzIBvJ6",
+    "officers": [
+        "00000000-7bfb-4fe6-b005-b53576550c8f"
+    ]
+}
+```
 
 ## Save/Load
 Autosave will happen every 10 mins, or you can use the "Save" option from Overthrow menu if you are an officer. Saves are made to the `.db` folder in your profile folder. A save will also trigger whenever the server is stopped or restarted to avoid server crashes wiping progress, so keep this in mind. Ideally back this folder up only when the server is completely stopped. And it must be restored from backup only when server is completely stopped as well.
