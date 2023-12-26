@@ -1,6 +1,6 @@
 Your "wanted level" is between 1 and 5. Your current level is indicated in the top right with up to 5 stars.
 
-If your wanted level is 2 or above, you will be considered hostile and the OF will shoot at you.
+If your wanted level is 1 or above, you will be considered hostile and the OF will shoot at you.
 
 If you are physically seen (by line of sight, not sound) as a threat you will receive an instant 2 Star wanted level. Your visibility is indicated by an "eye" icon.
 
