@@ -2,7 +2,7 @@
 To restart your campaign in ARMA Reforger Overthrow you must do the following:
 
 1. Exit the game.
-1. Delete the entire folder called .db in My Documents\My Games\Arma Reforger\profile
+1. Delete the entire folder called `.db` in `My Documents\My Games\Arma Reforger\profile`
 1. Restart the game
 
 The process is the same for a dedicated server, you may need to contact your server host to find out where your "profile" folder is located
