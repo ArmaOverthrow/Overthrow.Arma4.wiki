@@ -1,5 +1,11 @@
 ### How do I restart the scenario?
-Exit the game. Delete the entire folder called `.db` in `My Documents\My Games\Arma Reforger\profile` Then restart the game
+To restart your campaign in ARMA Reforger Overthrow you must do the following:
+
+1. Exit the game.
+1. Delete the entire folder called .db in My Documents\My Games\Arma Reforger\profile
+1. Restart the game
+
+The process is the same for a dedicated server, you may need to contact your server host to find out where your "profile" folder is located
 
 ### I'm on xbox playing single player and I can't get past the first screen
 Overthrow Reforger does not currently work in SP (Single Player) on XBOX. The reason for this is due to there currently being no way to provide a persistent save on console in the base ARMA Reforger game. Bohemia Interactive has so far provided no ETA on when something will be available to address this. 
