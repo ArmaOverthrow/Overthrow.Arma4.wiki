@@ -2,7 +2,6 @@
 ## [[Getting Started]]
 ## [[Factions]]
 ## [[Support]]
-## [[Dedicated Server Setup]]
 ## [[Frequently Asked Questions]]
 ***
 # Server Guide
