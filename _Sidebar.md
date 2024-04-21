@@ -1,7 +1,10 @@
+# Player Guide
 ## [[Getting Started]]
 ## [[Factions]]
 ## [[Support]]
-## [[Stability]]
-## [[Customization]]
 ## [[Dedicated Server Setup]]
 ## [[Frequently Asked Questions]]
+
+# Server Guide
+## [[Customization]]
+## [[Dedicated Server Setup]]
