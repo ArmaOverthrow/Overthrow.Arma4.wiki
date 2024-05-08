@@ -24,6 +24,6 @@ Overthrow uses a system called "Enfusion Persistence Framework" to save/load. Th
 ***
 
 ### Where can I get help with server hosting-related problems?
-First, you should determine if the issue happens with a base game scenario and not just with hosting Overthrow. If you have issues related to client connections, etc.  you should checkout the official ArmA Discord or forums for help instead of the Overthrow Discord. 
+First, you should determine if the issue happens with a base game scenario and not just with hosting Overthrow (including while not using extra mods). If you have issues related to client connections, etc.  you should checkout the official ArmA Discord or forums for help instead of the Overthrow Discord. 
 
 If the issue is specific to the Overthrow scenario, then the Overthrow Discord would be the appropriate place under the #reforger-support channel.
