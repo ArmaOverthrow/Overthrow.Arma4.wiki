@@ -51,7 +51,7 @@ If you want to add a whole new faction to Overthrow that can be selected on game
 1. Create a `FactionName_OverthrowData.conf` config file or copy an existing one, make it the type `OVT_Faction`
 1. Create a sub-world (see below) and add both configs to the `OverthrowFactionManager`
 
-This will be made possible without a sub-world soon.
+This will be made possible without a sub-world soon. For an example of a custom faction you can look at https://github.com/ArmaOverthrow/Overthrow.Arma4.RHS
 
 ### Creating a sub-world
 
@@ -94,6 +94,9 @@ If you want to customize the code in your Overthrow, you will need to "mod" the 
 
 ### Advanced: Creating a new world from scratch
 #### Third-Party maps
+
+> Note: this section is very incomplete. You need to do a lot more to get Overthrow working on a map. If you know your way around Reforger Tools then you can take a look at how the default Overthrow map is configured to try and work it out. This section will be completed later.
+
 If you are a map creator who wants to make Overthrow work with your map, we recommend that you do NOT add Overthrow as a dependancy of your map project. Your map should be released with minimal dependancies and you instead create a separate mod called `Overthrow: Your Map Name` which sets both your map and Overthrow as dependancies. Release both separately and link to the Overthrow mission in your map's description if you like.
 
 If you just want to make Overthrow work on your favourite third party map, that's also possible.
@@ -118,8 +121,6 @@ If you just want to make Overthrow work on your favourite third party map, that'
   - LoadoutManager_Base
 
 #### Configuration
-
-> Note: this section is very incomplete. You need to do a lot more to get Overthrow working on a map. If you know your way around Reforger Tools then you can take a look at how the default Overthrow map is configured to try and work it out. This section will be completed later.
 
 1. Click on the SCR_CameraManager and set the options down the bottom "Default view position" and "Default view angles" to choose a beautiful camera position to show before the game starts
 1. Click on the LoadoutManager_Base and choose a default player loadout (only the FIA faction is needed, other factions may or may not work) or choose the loadout provided with Overthrow
