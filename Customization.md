@@ -26,6 +26,7 @@ If you already have a workbench project, you just need to add Overthrow as a dep
 
 1. Open Workbench > Settings
 1. Add `59B657D731E2A11D` as a dependancy, this is the ID of the Overthrow mod in Reforger
+1. Restart workbench to load the dependancies
 
 ![Adding Overthrow as a dependancy](https://i.imgur.com/Z1K53G1.png)
 
