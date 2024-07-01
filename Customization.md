@@ -22,7 +22,7 @@ Copy the following folders from your `My Documents\My Games\ArmaReforger\addons`
 
 ### Adapting an existing project
 
-If you already have a workbench project, you just need to add Overthrow as a dependancy
+Only do this if you already have a workbench project created. If you created one above you dont need to do this. For an existing project you can add Overthrow as a dependancy
 
 1. Open Workbench > Settings
 1. Add `59B657D731E2A11D` as a dependancy, this is the ID of the Overthrow mod in Reforger
