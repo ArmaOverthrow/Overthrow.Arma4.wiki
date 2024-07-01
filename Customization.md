@@ -23,11 +23,15 @@
 Using the Arma Reforger tools, you can:
 
 - Create your own version of Overthrow with different settings and values
-- Create a compatibility mod that makes another mod work with Overthrow
+- Change the prices
+- Create a compatibility mod that makes another mod work with Overthrow, or sets the prices for the mod's items in stores etc
 - Add a new faction that is selectable on game start with a different set of gear, soldiers, flags etc
 - Add/Remove/Move bases or towns
 - Port Overthrow to a different map
 - Change the composition of "prefabs" such as roadblocks or buildings
+- Add items that can be placed at houses, FOBs and bases
+- Add buildings that can be built at bases/FOBs
+- Add jobs
 - Change almost anything else about your Overthrow experience
 
 You are free to post your own versions, modifications, compatability patches etc to the Arma Reforger Workshop, and we support anyone to do so via our discord. If your modification becomes popular we may request that we include your changes in the base Overthrow, but this is completely at your discretion. We will not do it without asking you.
