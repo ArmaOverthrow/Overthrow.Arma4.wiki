@@ -2,10 +2,10 @@ The process for creating your own custom Overthrow missions, porting Overthrow t
 
 First of all just install "Arma Reforger Tools" from the tools section of your Steam client. You must own the Steam (PC) version of Arma Reforger, it is not possible to create content on Xbox. Make sure the Overthrow mod is also installed into your game and is up to date before continuing.
 
-### Questions and guidance
+## Questions and guidance
 Please use the `#reforger-dev` channel on discord to ask about customizing Overthrow. Someone there should be able to help you. If your question is about general editing of Arma Reforger or the use of Arma Reforger tools, you may get more response from the ARMA discord: https://discord.gg/J7V4y5xk
 
-### Copy Overthrow and its dependancies into your workbench folder
+## Copy Overthrow and its dependancies into your workbench folder
 Copy the following folders from your `My Documents\My Games\ArmaReforger\addons` into `My Documents\My Games\ArmaReforgerWorkbench\addons`:
 
 - Overthrow_59B657D731E2A11D
@@ -13,14 +13,14 @@ Copy the following folders from your `My Documents\My Games\ArmaReforger\addons`
 - EnfusionPersistenceFramework_5D6EBC81EB1842EF
 - OLDCARSCivilianClothing_5ED8D02E6CBD7D4E
 
-### Create a new Workbench Project
+## Create a new Workbench Project
 
 1. Open the Arma Reforger Tools, in the Enfusion Workbench Launcher click on "Create New"
 1. Give the Project a name, location and choose "Overthrow" as a dependancy. Use a name that describes what you want to do in case you want to publish it. ie "Overthrow: `Your server name`" or "Overthrow: Cheaper guns" etc
 
 ![Creating a new project](https://i.imgur.com/plLRJTR.png)
 
-### Adapting an existing project
+## Adapting an existing project
 
 Only do this if you already have a workbench project created. If you created one above you dont need to do this. For an existing project you can add Overthrow as a dependancy
 
@@ -39,11 +39,11 @@ If you want to tweak values, add to the config files or change the prefabs, you 
 
 When your mod is active, it will use your overridden version. If all you are doing is overriding configs or prefabs, you do not need to create a "sub-world" as below.
 
-### Changing soldier loadouts
+## Changing soldier loadouts
 
 If you want to equip the spawned soldiers with specific gear (ie from another mod) then you use the above method to override the soldier prefabs and change their loadout. If the mod comes with it's own soldier/group prefabs you can replace the vanilla ones in the faction configs under `Configs\Faction`
 
-### Creating a new faction
+## Creating a new faction
 
 If you want to add a whole new faction to Overthrow that can be selected on game start, its a little more complicated.
 
@@ -55,7 +55,7 @@ If you want to add a whole new faction to Overthrow that can be selected on game
 
 For an example of a custom faction you can look at https://github.com/ArmaOverthrow/Overthrow.Arma4.RHS
 
-### Creating a sub-world
+## Creating a sub-world
 
 If what you want to change is not in a config file or prefab, it is probably in the Overthrow mission world. You will need to create your own "world" that inherits an existing official Overthrow world (For porting to other maps see below)
 
@@ -73,7 +73,7 @@ You now have your own version of the mission that inherits from Overthrow. If we
 
 We will go into more detail about how all of these work on the wiki at a later date, but if you have a look around those components you will find everything from prices to loadouts and hundreds of hidden variables. Simply change what you want and if you followed the steps above they will only apply to your mod. Slowly everything is being moved into config files so that you don't need a mission world to change them.
 
-### Creating your own mission
+## Creating your own mission
 
 If you have created a sub-world, you will need to make your world an option from inside the actual game so you can play it outside of the Workbench. To this you create a mission config:
 
@@ -86,7 +86,7 @@ If you have created a sub-world, you will need to make your world an option from
 
 You should be able to now see your mission as an option when you open your game and make sure your workbench mod is loaded. If you want to use it on a server or in multiplayer you will need to "Publish" your mod to the Reforger workbench.
 
-### Advanced: Script customization
+## Advanced: Script customization
 If you want to customize the code in your Overthrow, you will need to "mod" the scripts.
 
 1. Find the script you want to change
@@ -94,8 +94,8 @@ If you want to customize the code in your Overthrow, you will need to "mod" the 
 1. Use `modded class` at the top of your script and the same name for the class
 1. Override the methods you need to and alter their functionality
 
-### Advanced: Creating a new world from scratch
-#### Third-Party maps
+## Advanced: Creating a new world from scratch
+### Third-Party maps
 
 > Note: this section is very incomplete. You need to do a lot more to get Overthrow working on a map. If you know your way around Reforger Tools then you can take a look at how the default Overthrow map is configured to try and work it out. This section will be completed later.
 
@@ -103,7 +103,7 @@ If you are a map creator who wants to make Overthrow work with your map, we reco
 
 If you just want to make Overthrow work on your favourite third party map, that's also possible.
 
-#### Set-up
+### Set-up
 
 1. Load the map world you want to add Overthrow to
 1. Click on File > New World
@@ -122,7 +122,7 @@ If you just want to make Overthrow work on your favourite third party map, that'
   - ScriptedChatEntity
   - LoadoutManager_Base
 
-#### Configuration
+### Configuration
 
 1. Click on the SCR_CameraManager and set the options down the bottom "Default view position" and "Default view angles" to choose a beautiful camera position to show before the game starts
 1. Click on the LoadoutManager_Base and choose a default player loadout (only the FIA faction is needed, other factions may or may not work) or choose the loadout provided with Overthrow
