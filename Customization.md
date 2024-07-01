@@ -50,7 +50,7 @@ If you want to add a whole new faction to Overthrow that can be selected on game
 1. Create a `FactionName.conf` config file or copy an existing one, make it the type `Faction`
 1. Create a `FactionName_OverthrowData.conf` config file or copy an existing one, make it the type `OVT_Faction`
 1. Override the `Prefabs/GameMode/OVT_OverthrowFactionManager` prefab in Overthrow
-1. Add both your configs to the faction manager
+1. Add both your configs to the faction manager, the "Faction" config goes in the factions section, the "OVT_faction" config goes in the "Overthrow Factions" section. Both should use the same "faction key"
 
 For an example of a custom faction you can look at https://github.com/ArmaOverthrow/Overthrow.Arma4.RHS
 
