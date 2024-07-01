@@ -1,18 +1,21 @@
 ## Contents 
+- [Introduction](#introduction)
 - [Questions and guidance](#questions-and-guidance)
 - [Copy Overthrow and its dependancies into your workbench folder](#copy-overthrow-and-its-dependancies-into-your-workbench-folder)
 - [Create a new Workbench Project](#create-a-new-workbench-project)
 - [Adapting an existing project](#adapting-an-existing-project)
-- [Config/Prefab customization](#config-prefab-customization)
-- [Changing soldier loadouts](#changing-soldier-loadouts)
-- [Creating a new faction](#creating-a-new-faction)
-- [Creating a sub-world](#creating-a-sub-world)
-- [Creating your own mission](#creating-your-own-mission)
-- [Advanced: Script customization](#advanced--script-customization)
-- [Advanced: Creating a new world from scratch](#advanced--creating-a-new-world-from-scratch)
-  * [Third-Party maps](#third-party-maps)
-  * [Set-up](#set-up)
-  * [Configuration](#configuration)
+- [Basic Customization](#basic-customization)
+  * [Config/Prefab customization](#config-prefab-customization)
+  * [Changing soldier loadouts](#changing-soldier-loadouts)
+  * [Creating a new faction](#creating-a-new-faction)
+- [Advanced Customization](#advanced-customization)
+  * [Creating a sub-world](#creating-a-sub-world)
+  * [Creating your own mission](#creating-your-own-mission)
+  * [Script customization](#script-customization)
+  * [Creating a new world from scratch](#creating-a-new-world-from-scratch)
+    + [Third-Party maps](#third-party-maps)
+    + [Set-up](#set-up)
+    + [Configuration](#configuration)
 
 ## Introduction
 The process for creating your own custom Overthrow missions, porting Overthrow to other maps, or just tweaking your own experience is relatively much simpler than in Overthrow 1.0. You are also free to post your own versions, modifications, compatability patches etc to the Arma Reforger Workshop.
@@ -47,7 +50,8 @@ Only do this if you already have a workbench project created. If you created one
 
 ![Adding Overthrow as a dependancy](https://i.imgur.com/Z1K53G1.png)
 
-## Config/Prefab customization
+## Basic Customization
+### Config/Prefab customization
 If you want to tweak values, add to the config files or change the prefabs, you can "override" them in your mod
 
 1. Find the config file or prefab you want to override
@@ -56,11 +60,11 @@ If you want to tweak values, add to the config files or change the prefabs, you 
 
 When your mod is active, it will use your overridden version. If all you are doing is overriding configs or prefabs, you do not need to create a "sub-world" as below.
 
-## Changing soldier loadouts
+### Changing soldier loadouts
 
 If you want to equip the spawned soldiers with specific gear (ie from another mod) then you use the above method to override the soldier prefabs and change their loadout. If the mod comes with it's own soldier/group prefabs you can replace the vanilla ones in the faction configs under `Configs\Faction`
 
-## Creating a new faction
+### Creating a new faction
 
 If you want to add a whole new faction to Overthrow that can be selected on game start, its a little more complicated.
 
@@ -72,7 +76,8 @@ If you want to add a whole new faction to Overthrow that can be selected on game
 
 For an example of a custom faction you can look at https://github.com/ArmaOverthrow/Overthrow.Arma4.RHS
 
-## Creating a sub-world
+## Advanced Customization
+### Creating a sub-world
 
 If what you want to change is not in a config file or prefab, it is probably in the Overthrow mission world. You will need to create your own "world" that inherits an existing official Overthrow world (For porting to other maps see below)
 
@@ -90,7 +95,7 @@ You now have your own version of the mission that inherits from Overthrow. If we
 
 We will go into more detail about how all of these work on the wiki at a later date, but if you have a look around those components you will find everything from prices to loadouts and hundreds of hidden variables. Simply change what you want and if you followed the steps above they will only apply to your mod. Slowly everything is being moved into config files so that you don't need a mission world to change them.
 
-## Creating your own mission
+### Creating your own mission
 
 If you have created a sub-world, you will need to make your world an option from inside the actual game so you can play it outside of the Workbench. To this you create a mission config:
 
@@ -103,7 +108,7 @@ If you have created a sub-world, you will need to make your world an option from
 
 You should be able to now see your mission as an option when you open your game and make sure your workbench mod is loaded. If you want to use it on a server or in multiplayer you will need to "Publish" your mod to the Reforger workbench.
 
-## Advanced: Script customization
+### Script customization
 If you want to customize the code in your Overthrow, you will need to "mod" the scripts.
 
 1. Find the script you want to change
@@ -111,8 +116,8 @@ If you want to customize the code in your Overthrow, you will need to "mod" the 
 1. Use `modded class` at the top of your script and the same name for the class
 1. Override the methods you need to and alter their functionality
 
-## Advanced: Creating a new world from scratch
-### Third-Party maps
+### Creating a new world from scratch
+#### Third-Party maps
 
 > Note: this section is very incomplete. You need to do a lot more to get Overthrow working on a map. If you know your way around Reforger Tools then you can take a look at how the default Overthrow map is configured to try and work it out. This section will be completed later.
 
@@ -120,7 +125,7 @@ If you are a map creator who wants to make Overthrow work with your map, we reco
 
 If you just want to make Overthrow work on your favourite third party map, that's also possible.
 
-### Set-up
+#### Set-up
 
 1. Load the map world you want to add Overthrow to
 1. Click on File > New World
@@ -139,7 +144,7 @@ If you just want to make Overthrow work on your favourite third party map, that'
   - ScriptedChatEntity
   - LoadoutManager_Base
 
-### Configuration
+#### Configuration
 
 1. Click on the SCR_CameraManager and set the options down the bottom "Default view position" and "Default view angles" to choose a beautiful camera position to show before the game starts
 1. Click on the LoadoutManager_Base and choose a default player loadout (only the FIA faction is needed, other factions may or may not work) or choose the loadout provided with Overthrow
