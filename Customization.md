@@ -16,7 +16,7 @@ Copy the following folders from your `My Documents\My Games\ArmaReforger\addons`
 ### Create a new Workbench Project
 
 1. Open the Arma Reforger Tools, in the Enfusion Workbench Launcher click on "Create New"
-1. Give the Project a name, location and choose "Overthrow" as a dependancy. Use a name that describes what you want to do in case you need to publish it. ie "Overthrow - `Your server name`" or "Overthrow - Cheaper guns" etc
+1. Give the Project a name, location and choose "Overthrow" as a dependancy. Use a name that describes what you want to do in case you need to publish it. ie "Overthrow: `Your server name`" or "Overthrow: Cheaper guns" etc
 
 ![Creating a new project](https://i.imgur.com/plLRJTR.png)
 
