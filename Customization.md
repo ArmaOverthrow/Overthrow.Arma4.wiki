@@ -11,9 +11,9 @@
   * [Creating a new faction](#creating-a-new-faction)
   * [Tweaking other values](#tweaking-other-values)
 - [Advanced Customization](#advanced-customization)
-  * [Creating a sub-world](#creating-a-sub-world)
-  * [Creating your own mission](#creating-your-own-mission)
   * [Script customization](#script-customization)
+  * [Map Customization](#map-customization)
+  * [Creating your own mission](#creating-your-own-mission)
   * [Creating a new world from scratch](#creating-a-new-world-from-scratch)
     + [Third-Party maps](#third-party-maps)
     + [Set-up](#set-up)
@@ -83,9 +83,16 @@ For an example of a custom faction you can look at https://github.com/ArmaOverth
 Most of the values Overthrow uses are in the "Game Mode" prefab located at `Prefabs\GameMode\OVT_OverthrowGameMode`. Override this file and change the values in the various "Manager" components on that prefab.
 
 ## Advanced Customization
-### Creating a sub-world
+### Script customization
+If you want to customize the code in your Overthrow, you will need to "mod" the scripts.
 
-If what you want to change is not in a config file or prefab, it is probably in the Overthrow mission world. You will need to create your own "world" that inherits an existing official Overthrow world (For porting to other maps see below)
+1. Find the script you want to change
+1. Create the same folder structure within your mod and put a script there with the same name
+1. Use `modded class` at the top of your script and the same name for the class
+1. Override the methods you need to and alter their functionality
+
+### Map Customization
+If you want to change the map, add/remove/move bases/towns etc. You will need to create your own "world" that inherits an existing official Overthrow world 
 
 1. In the Workbench, navigate to `Overthrow/Worlds/MP/OVT_Campaign_<Map>.ent` and double click it (The default Reforger map is "Eden")
 1. In the world editor that opens, click on File > New World
@@ -93,16 +100,9 @@ If what you want to change is not in a config file or prefab, it is probably in 
 1. Go File > Save World As
 1. Put the new world into a folder within your project, you should see a folder (ie "MyOverthrow" or whatever you called your project)
 
-You now have your own version of the mission that inherits from Overthrow. If we make any changes to the base world they will be reflected in your version as well. To change the parameters within the world:
-
-1. In the search field top left, type Overthrow
-1. Under "managers" you will see an OVT_OverthrowGameMode, click on it
-1. On the right hand side you will see a multitude of Components that configure Overthrow
-
-We will go into more detail about how all of these work on the wiki at a later date, but if you have a look around those components you will find everything from prices to loadouts and hundreds of hidden variables. Simply change what you want and if you followed the steps above they will only apply to your mod. Slowly everything is being moved into config files so that you don't need a mission world to change them.
+You now have your own version of the mission that inherits from Overthrow. If we make any changes to the base world they will be reflected in your version as well. You can now add bases or change the map however you want in your sub-world. 
 
 ### Creating your own mission
-
 If you have created a sub-world, you will need to make your world an option from inside the actual game so you can play it outside of the Workbench. To this you create a mission config:
 
 1. Click on your mod folder, or create a "Missions" folder if you want to
@@ -114,18 +114,10 @@ If you have created a sub-world, you will need to make your world an option from
 
 You should be able to now see your mission as an option when you open your game and make sure your workbench mod is loaded. If you want to use it on a server or in multiplayer you will need to "Publish" your mod to the Reforger workbench.
 
-### Script customization
-If you want to customize the code in your Overthrow, you will need to "mod" the scripts.
-
-1. Find the script you want to change
-1. Create the same folder structure within your mod and put a script there with the same name
-1. Use `modded class` at the top of your script and the same name for the class
-1. Override the methods you need to and alter their functionality
-
 ### Creating a new world from scratch
 #### Third-Party maps
 
-> Note: this section is very incomplete. You need to do a lot more to get Overthrow working on a map. If you know your way around Reforger Tools then you can take a look at how the default Overthrow map is configured to try and work it out. This section will be completed later.
+> Note: this section is very incomplete. You need to do a lot more to get Overthrow working on a new map. If you know your way around Reforger Tools then you can take a look at how the default Overthrow map is configured to try and work it out. This section will be completed later.
 
 If you are a map creator who wants to make Overthrow work with your map, we recommend that you do NOT add Overthrow as a dependancy of your map project. Your map should be released with minimal dependancies and you instead create a separate mod called `Overthrow: Your Map Name` which sets both your map and Overthrow as dependancies. Release both separately and link to the Overthrow mission in your map's description if you like.
 
