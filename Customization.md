@@ -102,10 +102,9 @@ If you just want to make Overthrow work on your favourite third party map, that'
 
 #### Configuration
 
-> Note: this section of the guide will change often. Make sure to check back as configuration and required map prefabs are likely to change a lot during development.
+> Note: this section is very incomplete. You need to do a lot more to get Overthrow working on a map. If you know your way around Reforger Tools then you can take a look at how the default Overthrow map is configured to try and work it out. This section will be completed later.
 
 1. Click on the SCR_CameraManager and set the options down the bottom "Default view position" and "Default view angles" to choose a beautiful camera position to show before the game starts
 1. Click on the LoadoutManager_Base and choose a default player loadout (only the FIA faction is needed, other factions may or may not work) or choose the loadout provided with Overthrow
 1. Change any other settings you want to on OVT_OverthrowGameMode and change the available factions if you need in OVT_FactionManager
-
-The Overthrow mod does it's best to detect as much as possible, from houses to enemy bases etc. It does this by looking at map markers and model names. To help Overthrow find the correct landmarks on your map, make sure to use GenericEntitys with SCR_MapDescriptorComponents attached the same way they are used in the vanilla Arma Reforger maps supplied by Bohemia. Overthrow will use these to find towns, bases, radio towers etc. The occupying faction will also comply to building slots for checkpoints and base upgrades so make sure to place them on your map as well.
+1. Do all the other stuff that isnt documented here yet (sorry)
