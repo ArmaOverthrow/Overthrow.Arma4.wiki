@@ -1,9 +1,10 @@
 ## Contents 
 - [Introduction](#introduction)
 - [Questions and guidance](#questions-and-guidance)
-- [Copy Overthrow and its dependancies into your workbench folder](#copy-overthrow-and-its-dependancies-into-your-workbench-folder)
-- [Create a new Workbench Project](#create-a-new-workbench-project)
-- [Adapting an existing project](#adapting-an-existing-project)
+- [Setup](#setup)
+  * [Copy Overthrow and its dependancies into your workbench folder](#copy-overthrow-and-its-dependancies-into-your-workbench-folder)
+  * [Create a new Workbench Project](#create-a-new-workbench-project)
+  * [Adapting an existing project](#adapting-an-existing-project)
 - [Basic Customization](#basic-customization)
   * [Config/Prefab customization](#config-prefab-customization)
   * [Changing soldier loadouts](#changing-soldier-loadouts)
@@ -25,7 +26,8 @@ First of all just install "Arma Reforger Tools" from the tools section of your S
 ## Questions and guidance
 Please use the `#reforger-dev` channel on discord to ask about customizing Overthrow. Someone there should be able to help you. If your question is about general editing of Arma Reforger or the use of Arma Reforger tools, you may get more response from the ARMA discord: https://discord.gg/J7V4y5xk
 
-## Copy Overthrow and its dependancies into your workbench folder
+## Setup
+### Copy Overthrow and its dependancies into your workbench folder
 Copy the following folders from your `My Documents\My Games\ArmaReforger\addons` into `My Documents\My Games\ArmaReforgerWorkbench\addons`:
 
 - Overthrow_59B657D731E2A11D
@@ -33,14 +35,14 @@ Copy the following folders from your `My Documents\My Games\ArmaReforger\addons`
 - EnfusionPersistenceFramework_5D6EBC81EB1842EF
 - OLDCARSCivilianClothing_5ED8D02E6CBD7D4E
 
-## Create a new Workbench Project
+### Create a new Workbench Project
 
 1. Open the Arma Reforger Tools, in the Enfusion Workbench Launcher click on "Create New"
 1. Give the Project a name, location and choose "Overthrow" as a dependancy. Use a name that describes what you want to do in case you want to publish it. ie "Overthrow: `Your server name`" or "Overthrow: Cheaper guns" etc
 
 ![Creating a new project](https://i.imgur.com/plLRJTR.png)
 
-## Adapting an existing project
+### Adapting an existing project
 
 Only do this if you already have a workbench project created. If you created one above you dont need to do this. For an existing project you can add Overthrow as a dependancy
 
