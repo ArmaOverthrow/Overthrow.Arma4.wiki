@@ -51,6 +51,8 @@ If you want to add a whole new faction to Overthrow that can be selected on game
 1. Create a `FactionName_OverthrowData` config file or copy an existing one, make it the type `OVT_Faction`
 1. Create a sub-world (see below) and add both configs to the `OverthrowFactionManager`
 
+This will be made possible without a sub-world soon.
+
 ### Creating a sub-world
 
 If what you want to change is not in a config file or prefab, it is probably in the Overthrow mission world. You will need to create your own "world" that inherits an existing official Overthrow world (For porting to other maps see below)
