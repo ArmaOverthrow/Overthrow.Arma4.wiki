@@ -4,7 +4,11 @@ First of all just install "Arma Reforger Tools" from the tools section of your S
 
 ### Copy Overthrow and its dependancies into your workbench folder
 
-1. Copy `Overthrow`, `EnfusionDatabaseFramework` and `EnfusionPersistenceFramework` from your `My Documents\My Games\ArmaReforger\addons` into `My Documents\My Games\ArmaReforgerWorkbench\addons`
+Copy the following folders from your `My Documents\My Games\ArmaReforger\addons` into `My Documents\My Games\ArmaReforgerWorkbench\addons`:
+
+- Overthrow_59B657D731E2A11D
+- EnfusionDatabaseFramework_5D6EA74A94173EDF
+- EnfusionPersistenceFramework_5D6EBC81EB1842EF
 
 ### Create a new Workbench Project
 
