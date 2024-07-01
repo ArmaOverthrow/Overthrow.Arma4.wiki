@@ -87,9 +87,11 @@ Most of the values Overthrow uses are in the "Game Mode" prefab located at `Pref
 If you want to customize the code in your Overthrow, you will need to "mod" the scripts.
 
 1. Find the script you want to change
-1. Create the same folder structure within your mod and put a script there with the same name
+1. Create the same folder structure in your mod, add a "Modded" folder within that folder and put a script there with the same name
 1. Use `modded class` at the top of your script and the same name for the class
 1. Override the methods you need to and alter their functionality
+
+See the BI wiki for more information on modding classes: https://community.bistudio.com/wiki/Arma_Reforger:Scripting_Modding
 
 ### Map Customization
 If you want to change the map, add/remove/move bases/towns etc. You will need to create your own "world" that inherits an existing official Overthrow world 
