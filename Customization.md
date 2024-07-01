@@ -39,6 +39,18 @@ If you want to tweak values, add to the config files or change the prefabs, you 
 
 When your mod is active, it will use your overridden version. If all you are doing is overriding configs or prefabs, you do not need to create a "sub-world" as below.
 
+### Changing soldier loadouts
+
+If you want to equip the spawned soldiers with specific gear (ie from another mod) then you use the above method to override the soldier prefabs and change their loadout. If the mod comes with it's own soldier/group prefabs you can replace the vanilla ones in the faction configs under `Configs\Faction`
+
+### Creating a new faction
+
+If you want to add a whole new faction to Overthrow that can be selected on game start, its a little more complicated.
+
+1. Create a `FactionName.conf` config file or copy an existing one, make it the type `Faction`
+1. Create a `FactionName_OverthrowData` config file or copy an existing one, make it the type `OVT_Faction`
+1. Create a sub-world (see below) and add both configs to the `OverthrowFactionManager`
+
 ### Creating a sub-world
 
 If what you want to change is not in a config file or prefab, it is probably in the Overthrow mission world. You will need to create your own "world" that inherits an existing official Overthrow world (For porting to other maps see below)
