@@ -20,14 +20,24 @@
     + [Configuration](#configuration)
 
 ## Introduction
-The process for creating your own custom Overthrow missions, porting Overthrow to other maps, or just tweaking your own experience is relatively much simpler than in Overthrow 1.0. You are also free to post your own versions, modifications, compatability patches etc to the Arma Reforger Workshop.
+Using the Arma Reforger tools, you can:
 
-First of all just install "Arma Reforger Tools" from the tools section of your Steam client. You must own the Steam (PC) version of Arma Reforger, it is not possible to create content on Xbox. Make sure the Overthrow mod is also installed into your game and is up to date before continuing.
+- Create your own version of Overthrow with different settings and values
+- Create a compatibility mod that makes another mod work with Overthrow
+- Add a new faction that is selectable on game start with a different set of gear, soldiers, flags etc
+- Add/Remove/Move bases or towns
+- Port Overthrow to a different map
+- Change the composition of "prefabs" such as roadblocks or buildings
+- Change almost anything else about your Overthrow experience
+
+You are free to post your own versions, modifications, compatability patches etc to the Arma Reforger Workshop, and we support anyone to do so via our discord. If your modification becomes popular we may request that we include your changes in the base Overthrow, but this is completely at your discretion. We will not do it without asking you.
 
 ## Questions and guidance
 Please use the `#reforger-dev` channel on discord to ask about customizing Overthrow. Someone there should be able to help you. If your question is about general editing of Arma Reforger or the use of Arma Reforger tools, you may get more response from the ARMA discord: https://discord.gg/J7V4y5xk
 
 ## Setup
+First, install "Arma Reforger Tools" from the tools section of your Steam client. You must own the Steam (PC) version of Arma Reforger, it is not possible to create content on Xbox. Make sure the Overthrow mod is also installed into your game and is up to date before continuing.
+
 ### Copy Overthrow and its dependancies into your workbench folder
 Copy the following folders from your `My Documents\My Games\ArmaReforger\addons` into `My Documents\My Games\ArmaReforgerWorkbench\addons`:
 
