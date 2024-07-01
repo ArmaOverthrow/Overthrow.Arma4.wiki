@@ -3,7 +3,7 @@ The process for creating your own custom Overthrow missions, porting Overthrow t
 First of all just install "Arma Reforger Tools" from the tools section of your Steam client. You must own the Steam (PC) version of Arma Reforger, it is not possible to create content on Xbox. Make sure the Overthrow mod is also installed into your game and is up to date before continuing.
 
 ### Questions and guidance
-Please use the #reforger-dev channel on discord to ask about customizing Overthrow. Someone there should be able to help you. If your question is about general editing of Arma Reforger or the use of Arma Reforger tools, you may get more response from the ARMA discord: https://discord.gg/J7V4y5xk
+Please use the `#reforger-dev` channel on discord to ask about customizing Overthrow. Someone there should be able to help you. If your question is about general editing of Arma Reforger or the use of Arma Reforger tools, you may get more response from the ARMA discord: https://discord.gg/J7V4y5xk
 
 ### Copy Overthrow and its dependancies into your workbench folder
 Copy the following folders from your `My Documents\My Games\ArmaReforger\addons` into `My Documents\My Games\ArmaReforgerWorkbench\addons`:
