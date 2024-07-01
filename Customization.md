@@ -48,7 +48,7 @@ If you want to equip the spawned soldiers with specific gear (ie from another mo
 If you want to add a whole new faction to Overthrow that can be selected on game start, its a little more complicated.
 
 1. Create a `FactionName.conf` config file or copy an existing one, make it the type `Faction`
-1. Create a `FactionName_OverthrowData` config file or copy an existing one, make it the type `OVT_Faction`
+1. Create a `FactionName_OverthrowData.conf` config file or copy an existing one, make it the type `OVT_Faction`
 1. Create a sub-world (see below) and add both configs to the `OverthrowFactionManager`
 
 This will be made possible without a sub-world soon.
