@@ -11,6 +11,7 @@ Copy the following folders from your `My Documents\My Games\ArmaReforger\addons`
 - Overthrow_59B657D731E2A11D
 - EnfusionDatabaseFramework_5D6EA74A94173EDF
 - EnfusionPersistenceFramework_5D6EBC81EB1842EF
+- OLDCARSCivilianClothing_5ED8D02E6CBD7D4E
 
 ### Create a new Workbench Project
 
