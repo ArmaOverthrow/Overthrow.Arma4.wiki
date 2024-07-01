@@ -2,6 +2,10 @@ The process for creating your own custom Overthrow missions, porting Overthrow t
 
 First of all just install "Arma Reforger Tools" from the tools section of your Steam client. You must own the Steam (PC) version of Arma Reforger, it is not possible to create content on Xbox. Make sure the Overthrow mod is also installed into your game and is up to date before continuing.
 
+### Copy Overthrow and its dependancies into your workbench folder
+
+1. Copy `Overthrow`, `EnfusionDatabaseFramework` and `EnfusionPersistenceFramework` from your `My Documents\My Games\ArmaReforger\addons` into `My Documents\My Games\ArmaReforgerWorkbench\addons`
+
 ### Create a new Workbench Project
 
 1. When you open Arma Reforger Tools, in the Enfusion Workbench Launcher click on "Create New"
