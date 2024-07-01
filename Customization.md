@@ -30,9 +30,18 @@ Only do this if you already have a workbench project created. If you created one
 
 ![Adding Overthrow as a dependancy](https://i.imgur.com/Z1K53G1.png)
 
-### Basic Setup
+### Config/Prefab customization
+If you want to tweak values, add to the config files or change the prefabs, you can "override" them in your mod
 
-Create your own "world" that inherits an existing official Overthrow world (For porting to other maps see below)
+1. Find the config file or prefab you want to override
+1. Right click it, and choose `Override in <your mod>`
+1. Make the changes to your override file
+
+When your mod is active, it will use your overridden version. If all you are doing is overriding configs or prefabs, you do not need to create a "sub-world" as below.
+
+### Creating a sub-world
+
+If what you want to change is not in a config file or prefab, it is probably in the Overthrow mission world. You will need to create your own "world" that inherits an existing official Overthrow world (For porting to other maps see below)
 
 1. In the Workbench, navigate to `Overthrow/Worlds/MP/OVT_Campaign_<Map>.ent` and double click it (The default Reforger map is "Eden")
 1. In the world editor that opens, click on File > New World
@@ -40,31 +49,17 @@ Create your own "world" that inherits an existing official Overthrow world (For 
 1. Go File > Save World As
 1. Put the new world into a folder within your project, you should see a folder (ie "MyOverthrow" or whatever you called your project)
 
-And you are ready to start creating your own special snowflake version of Overthrow.
-
-### Minor Customization
-
-If you just want to customize your experience a little, including:
-
-- Changing prices
-- Changing loadouts
-- Changing what shops or the gun dealers sell
-- Making a third-party weapon mod work
-- Adding vehicles from third-party mods
-- Tweaking hidden variables
-- etc.
-
-Then it's super easy!
+You now have your own version of the mission that inherits from Overthrow. If we make any changes to the base world they will be reflected in your version as well. To change the parameters within the world:
 
 1. In the search field top left, type Overthrow
 1. Under "managers" you will see an OVT_OverthrowGameMode, click on it
 1. On the right hand side you will see a multitude of Components that configure Overthrow
 
-We will go into more detail about how all of these work on the wiki at a later date, but if you have a look around those components you will find everything from prices to loadouts and hundreds of hidden variables. Simply change what you want and if you followed the steps above they will only apply to your mod.
+We will go into more detail about how all of these work on the wiki at a later date, but if you have a look around those components you will find everything from prices to loadouts and hundreds of hidden variables. Simply change what you want and if you followed the steps above they will only apply to your mod. Slowly everything is being moved into config files so that you don't need a mission world to change them.
 
 ### Creating your own mission
 
-To make your world an option from inside the actual game so you can play it outside of the Workbench you need to create a mission config:
+If you have created a sub-world, you will need to make your world an option from inside the actual game so you can play it outside of the Workbench. To this you create a mission config:
 
 1. Click on your mod folder, or create a "Missions" folder if you want to
 1. In the workbench, bottom left, click Create > Config File
@@ -74,6 +69,14 @@ To make your world an option from inside the actual game so you can play it outs
 1. Enter the other details ie name, add images if you want (see Reforger docs)
 
 You should be able to now see your mission as an option when you open your game and make sure your workbench mod is loaded. If you want to use it on a server or in multiplayer you will need to "Publish" your mod to the Reforger workbench.
+
+### Advanced: Script customization
+If you want to customize the code in your Overthrow, you will need to "mod" the scripts.
+
+1. Find the script you want to change
+1. Create the same folder structure within your mod and put a script there with the same name
+1. Use `modded class` at the top of your script and the same name for the class
+1. Override the methods you need to and alter their functionality
 
 ### Advanced: Creating a new world from scratch
 #### Third-Party maps
