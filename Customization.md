@@ -9,6 +9,7 @@
   * [Config/Prefab customization](#config-prefab-customization)
   * [Changing soldier loadouts](#changing-soldier-loadouts)
   * [Creating a new faction](#creating-a-new-faction)
+  * [Tweaking other values](#tweaking-other-values)
 - [Advanced Customization](#advanced-customization)
   * [Creating a sub-world](#creating-a-sub-world)
   * [Creating your own mission](#creating-your-own-mission)
@@ -53,14 +54,13 @@ Only do this if you already have a workbench project created. If you created one
 ![Adding Overthrow as a dependancy](https://i.imgur.com/Z1K53G1.png)
 
 ## Basic Customization
+Most of the values you may want to tweak are located in "config" files and prefabs. These are very easy to customize using the "override" feature of Reforger modding. When your mod is active, it will use your "overridden" versions of the files.
+
 ### Config/Prefab customization
-If you want to tweak values, add to the config files or change the prefabs, you can "override" them in your mod
 
 1. Find the config file or prefab you want to override
 1. Right click it, and choose `Override in <your mod>`
 1. Make the changes to your override file
-
-When your mod is active, it will use your overridden version. If all you are doing is overriding configs or prefabs, you do not need to create a "sub-world" as below.
 
 ### Changing soldier loadouts
 
@@ -77,6 +77,10 @@ If you want to add a whole new faction to Overthrow that can be selected on game
 1. If you want your faction to be the default occupying faction when your mod is loaded, you can override `Prefabs\GameMode\OVT_OverthrowGameMode` and set `m_sDefaultOccupyingFaction` to the faction key
 
 For an example of a custom faction you can look at https://github.com/ArmaOverthrow/Overthrow.Arma4.RHS
+
+### Tweaking other values
+
+Most of the values Overthrow uses are in the "Game Mode" prefab located at `Prefabs\GameMode\OVT_OverthrowGameMode`. Override this file and change the values in the various "Manager" components on that prefab.
 
 ## Advanced Customization
 ### Creating a sub-world
