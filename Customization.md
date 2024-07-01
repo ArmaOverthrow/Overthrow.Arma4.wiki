@@ -1,3 +1,20 @@
+## Contents 
+- [Questions and guidance](#questions-and-guidance)
+- [Copy Overthrow and its dependancies into your workbench folder](#copy-overthrow-and-its-dependancies-into-your-workbench-folder)
+- [Create a new Workbench Project](#create-a-new-workbench-project)
+- [Adapting an existing project](#adapting-an-existing-project)
+  * [Config/Prefab customization](#config-prefab-customization)
+- [Changing soldier loadouts](#changing-soldier-loadouts)
+- [Creating a new faction](#creating-a-new-faction)
+- [Creating a sub-world](#creating-a-sub-world)
+- [Creating your own mission](#creating-your-own-mission)
+- [Advanced: Script customization](#advanced--script-customization)
+- [Advanced: Creating a new world from scratch](#advanced--creating-a-new-world-from-scratch)
+  * [Third-Party maps](#third-party-maps)
+  * [Set-up](#set-up)
+  * [Configuration](#configuration)
+
+## Introduction
 The process for creating your own custom Overthrow missions, porting Overthrow to other maps, or just tweaking your own experience is relatively much simpler than in Overthrow 1.0. You are also free to post your own versions, modifications, compatability patches etc to the Arma Reforger Workshop.
 
 First of all just install "Arma Reforger Tools" from the tools section of your Steam client. You must own the Steam (PC) version of Arma Reforger, it is not possible to create content on Xbox. Make sure the Overthrow mod is also installed into your game and is up to date before continuing.
