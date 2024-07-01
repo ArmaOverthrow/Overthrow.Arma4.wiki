@@ -3,7 +3,7 @@
 - [Copy Overthrow and its dependancies into your workbench folder](#copy-overthrow-and-its-dependancies-into-your-workbench-folder)
 - [Create a new Workbench Project](#create-a-new-workbench-project)
 - [Adapting an existing project](#adapting-an-existing-project)
-  * [Config/Prefab customization](#config-prefab-customization)
+- [Config/Prefab customization](#config-prefab-customization)
 - [Changing soldier loadouts](#changing-soldier-loadouts)
 - [Creating a new faction](#creating-a-new-faction)
 - [Creating a sub-world](#creating-a-sub-world)
@@ -47,7 +47,7 @@ Only do this if you already have a workbench project created. If you created one
 
 ![Adding Overthrow as a dependancy](https://i.imgur.com/Z1K53G1.png)
 
-### Config/Prefab customization
+## Config/Prefab customization
 If you want to tweak values, add to the config files or change the prefabs, you can "override" them in your mod
 
 1. Find the config file or prefab you want to override
