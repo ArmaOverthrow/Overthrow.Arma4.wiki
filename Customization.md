@@ -16,7 +16,7 @@ Copy the following folders from your `My Documents\My Games\ArmaReforger\addons`
 ### Create a new Workbench Project
 
 1. Open the Arma Reforger Tools, in the Enfusion Workbench Launcher click on "Create New"
-1. Give the Project a name, location and choose "Overthrow" as a dependancy. Use a name that describes what you want to do in case you need to publish it. ie "Overthrow - <My server name>" or "Overthrow - Cheaper guns"
+1. Give the Project a name, location and choose "Overthrow" as a dependancy. Use a name that describes what you want to do in case you need to publish it. ie "Overthrow - `Your server name`" or "Overthrow - Cheaper guns" etc
 
 ![Creating a new project](https://i.imgur.com/plLRJTR.png)
 
@@ -73,7 +73,7 @@ To make your world an option from inside the actual game so you can play it outs
 1. At the top, select your world
 1. Enter the other details ie name, add images if you want (see Reforger docs)
 
-You should be able to now see your mission as an option when you open your game and make sure your workbench mod is loaded. If you want to use it on a server or in multiplayer you will need to "Publish" your mod to the Reforger workbench. Please use a descriptive name so as not to confuse people. ie "Overthrow - <Your name or server name>" is fine. Don't just call it "My Overthrow" or "Overthrow1"
+You should be able to now see your mission as an option when you open your game and make sure your workbench mod is loaded. If you want to use it on a server or in multiplayer you will need to "Publish" your mod to the Reforger workbench.
 
 ### Advanced: Creating a new world from scratch
 #### Third-Party maps
