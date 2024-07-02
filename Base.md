@@ -1,1 +1,0 @@
-This wiki has moved to http://wiki.armaoverthrow.com/
