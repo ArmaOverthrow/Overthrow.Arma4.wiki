@@ -1,1 +1,0 @@
-If a city has a port, when the city is captured it will unlock and allow the import/export of any and all gear to and from your [[Warehouse]], including weapons.
